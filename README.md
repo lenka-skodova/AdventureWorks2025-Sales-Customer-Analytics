@@ -1,4 +1,3 @@
-Vymaž aktuálny obsah v editore README.md a skopíruj tam celý nasledujúci text:
 # AdventureWorks2025 – Sales & Customer Analytics
 
 ## Table of Contents
