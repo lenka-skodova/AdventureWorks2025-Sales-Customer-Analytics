@@ -406,4 +406,6 @@ Alternatively, view the PDF report or dashboard screenshots without installing P
 
 **Author:** Lenka Škodová
 
+**LinkedIn:** [Lenka Škodová](https://www.linkedin.com/in/lenka-škodová1990)
+
 **Tools:** Microsoft SQL Server | T-SQL | SSMS | Power Query | Power BI
