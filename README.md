@@ -238,11 +238,11 @@ Pacific generates approximately 9.7% of total revenue and 28.5% of gross profit,
 
 ### 2. European Growth and Profitability
 
-Europe contributed approximately **52.5% of total revenue growth in 2024**.
+Europe was the main driver of revenue growth in 2024, contributing 52.56% of the company's total YoY revenue increase. European revenue grew by 172.10%, increasing from $3.69M in 2023 to $10.03M in 2024.
 
 However, non-online gross margin declined from 4.28% in 2023 to -3.22% in 2024, while online gross margin reached 41.08% in 2024.
 
-*Figures pending final validation.*
+Gross margin figures pending final validation.
 
 ### 3. Sales Channel Profitability
 
@@ -295,7 +295,7 @@ This highlights the importance of evaluating product profitability alongside rev
 | Business Area | Recommendation |
 | --- | --- |
 | 1. Regional Performance | Investigate low profitability in North America and explore growth opportunities in more profitable regions. |
-| 2. European Growth and Profitability | Review selling prices, discounts and standard product costs in the European non-online channel. |
+| 2. European Growth and Profitability | Evaluate profitability across sales channels and product categories before increasing investment in Europe. Review selling prices, discounts and product costs to support sustainable and profitable growth. |
 | 3. Sales Channel Profitability | Investigate profitability differences between sales channels and identify opportunities to improve non-online margins. |
 | 4. Customer Concentration | Maintain strong relationships with key customers while developing other customer segments to reduce dependency. |
 | 5. High-Value Customers at Risk | Review previous purchases, identify possible reasons for customer inactivity and prepare targeted reactivation offers. |
