@@ -5,6 +5,7 @@
 - [View full PDF report](PowerBI/AdventureWorks2025.pdf)
 - [Download Power BI report (.pbix)](PowerBI/AdventureWorks2025.pbix)
 - [Explore SQL scripts](SQL/Analysis)
+- [Explore additional SQL analyses](SQL/Additional_Analysis)
 - [View dashboard screenshots](Screenshots)
 
 ![Project Overview](Screenshots/01_Project_Overview.png)
@@ -149,12 +150,21 @@ Calendar coverage was validated to ensure that all 38 months of the available sa
 
 The project uses T-SQL to prepare structured, reusable datasets for Power BI reporting and standalone SQL analysis.
 
-The SQL implementation consists of four analytical scripts and twelve SQL views, organised into four business analysis areas:
+The SQL implementation consists of eight analytical scripts and twelve SQL views, organised into four business analysis areas:
 
 - Sales Analysis
 - Customer Analysis
 - Cohort Analysis
 - Product Analysis
+
+### Additional SQL Analyses
+
+The following standalone analyses provide further insights and support the findings presented in the project:
+
+- [Regional Revenue Growth Contribution](SQL/Additional_Analysis/regional_revenue_growth_contribution.sql)
+- [Regional Profitability Analysis](SQL/Additional_Analysis/regional_profitability_analysis.sql)
+- [European Sales Channel Profitability](SQL/Additional_Analysis/europe_sales_channel_profitability.sql)
+- [Active Products Without Sales](SQL/Additional_Analysis/active_products_without_sales.sql)
 
 ### SQL Techniques
 
@@ -232,17 +242,15 @@ The following results refer to the full available sales history unless otherwise
 
 North America generates **72.2% of total revenue** but has the lowest gross margin of all regions (**6.87%**).
 
-Pacific generates approximately 9.7% of total revenue and 28.5% of gross profit, achieving a gross margin of 33.57%.
-
-*Pacific figures pending final validation.*
+Pacific generates approximately **9.7% of total revenue** and **28.5% of gross profit**, achieving the highest regional gross margin of **33.57%**.
 
 ### 2. European Growth and Profitability
 
-Europe was the main driver of revenue growth in 2024, contributing 52.56% of the company's total YoY revenue increase. European revenue grew by 172.10%, increasing from $3.69M in 2023 to $10.03M in 2024.
+Europe was the main driver of revenue growth in 2024, contributing **52.56% of the company's total YoY revenue increase**. European revenue grew by **172.10%**, increasing from $3.69M in 2023 to $10.03M in 2024.
 
-However, non-online gross margin declined from 4.28% in 2023 to -3.22% in 2024, while online gross margin reached 41.08% in 2024.
+However, non-online gross margin declined from **4.28% in 2023 to -3.22% in 2024**, while online gross margin increased from 40.55% to **41.08%**.
 
-Gross margin figures pending final validation.
+This highlights the importance of evaluating revenue growth alongside sales channel profitability.
 
 ### 3. Sales Channel Profitability
 
@@ -387,6 +395,15 @@ After creating the required views, execute:
 2. `02_Customer_Analysis.sql`
 3. `03_Cohort_Analysis.sql`
 4. `04_Product_Analysis.sql`
+
+The additional standalone analytical scripts can be executed independently after restoring the AdventureWorks2025 database:
+
+- `regional_revenue_growth_contribution.sql`
+- `regional_profitability_analysis.sql`
+- `europe_sales_channel_profitability.sql`
+- `active_products_without_sales.sql`
+
+These scripts are available in the [Additional Analysis folder](SQL/Additional_Analysis).
 
 ### 4. Open the Power BI Report
 
