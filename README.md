@@ -286,9 +286,9 @@ This highlights the importance of evaluating product profitability alongside rev
 
 ### 10. Active Products Without Sales
 
-14 active products were identified without recorded sales during the available observation period.
+**14 active finished goods** were identified without recorded sales in shipped orders during the available observation period. Based on their product names, all identified products appear to be bicycle components.
 
-*Product count pending final validation.*
+
 
 ## Business Recommendations
 
@@ -303,7 +303,7 @@ This highlights the importance of evaluating product profitability alongside rev
 | 7. Customer Retention | Investigate recurring purchasing cycles to improve inventory, production and marketing planning. |
 | 8. Product Category Profitability | Encourage cross-selling and product bundles to increase order value and gross profit. |
 | 9. Product-Level Profitability | Evaluate product profitability alongside revenue and investigate selling prices, discounts and standard costs. |
-| 10. Products Without Sales | Review product availability, customer demand and the relevance of these products within the portfolio. |
+| 10. Products Without Sales | Investigate the intended use of these components and determine whether the absence of recorded sales represents a business issue. |
 
 ![Key Findings and Business Recommendations](Screenshots/06_Key_Findings_Recommendations.png)
 
